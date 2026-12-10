@@ -8,7 +8,7 @@ description: 'Write-up for the General Machines Founding Team Engineer, Generali
 
 Sagnik Ghosh · Founding Team Engineer, Generalist · General Machines
 
-![Bangkok Plot Check: a plot drawn on the zone map, and its allowed space and design in 3D among the real buildings](/images/app-map-3d.jpeg)
+![Bangkok Plot Check: a plot drawn on the zone map, and its allowed space and design in 3D among the real buildings](/bangkok-plot-check-writeup/images/app-map-3d.jpeg)
 
 ## At a glance
 
@@ -83,7 +83,7 @@ Sagnik Ghosh · Founding Team Engineer, Generalist · General Machines
 - Parking sits in the lower floors and counts in both floor area and height.
 - The allowed space is calculated floor by floor:
 
-![How the allowed space is calculated: plot outline, setback per edge, cut the strip off, drop thin parts, stack the floors, separate checker](/images/allowed-space-steps.png)
+![How the allowed space is calculated: plot outline, setback per edge, cut the strip off, drop thin parts, stack the floors, separate checker](/bangkok-plot-check-writeup/images/allowed-space-steps.png)
 
 The checker shares no code with the cutting steps, so a geometry bug shows up as a failed check.
 
