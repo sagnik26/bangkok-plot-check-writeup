@@ -160,6 +160,6 @@ I'm a Software Engineer at Sony, building PlayStation API services and web and m
 
 - Résumé: [Google Drive](https://drive.google.com/file/d/1AaORnoAyjel9NkNs7mt7Vp22g4mVtaeB/view?usp=sharing)
 - LinkedIn: [linkedin.com/in/sagnik-ghosh26](https://www.linkedin.com/in/sagnik-ghosh26/)
-- GitHub: [github.com/sagnik26](https://github.com/sagnik26)
 - X: [x.com/Sagnik_26](https://x.com/Sagnik_26)
+- GitHub: [github.com/sagnik26](https://github.com/sagnik26)
 - Portfolio: [sagnikghosh.in](https://sagnikghosh.in/)
