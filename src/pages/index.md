@@ -30,6 +30,8 @@ Sagnik Ghosh · Founding Team Engineer, Generalist · General Machines
 
 [https://github.com/sagnik26/bangkok-plot-check](https://github.com/sagnik26/bangkok-plot-check)
 
+Release: [v1.0.0](https://github.com/sagnik26/bangkok-plot-check/releases/tag/v1.0.0), the same code I submitted *(release page added 15 Dec)*
+
 ## 3. How I approached it
 
 > *In short: a zone ย.9 plot check that cuts each floor from the real plot outline, checks it separately, and shows it in 3D among the real buildings.*
