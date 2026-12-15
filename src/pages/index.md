@@ -107,6 +107,7 @@ The checker shares no code with the cutting steps, so a geometry bug shows up as
 | A misread rule passes every check | The design builder and the checker read the same rules file, so the design still says it fits. That already happened three times here: the cl. 54 setback, the "why" lines the AI made up, and the office parking count. A test caught none of them. Each time, someone reread the law. |
 | Office parking count | The law counts only office rooms. The tool counts every floor except parking, so it asks for more spaces than the law does. That's on the safe side, and the README says so. |
 | Surroundings depend on OpenFreeMap | I've seen the tiles time out once. The tool now waits longer and tries again, but if the tile server is slow, the 3D city comes up empty. |
+| No warning about existing buildings or lanes *(found after submitting, added 15 Dec)* | The tool assumes a cleared site but doesn't say so. If a plot covers a lane or cuts through a building, there's no warning, and the 3D view can draw the new building through the old one. The size, height and setbacks for the drawn outline don't change. Tracked in [issue #24](https://github.com/sagnik26/bangkok-plot-check/issues/24). |
 
 **With another week, I'd:**
 
